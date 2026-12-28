@@ -33,13 +33,13 @@ HTML5 / CSS3 / JS   --->   Python FastAPI / Uvicorn ---> Upstage Solar-pro4
 (frontend/index.html)      (backend/main.py)             (langchain-upstage)
 ```
 
-| 영역 | 기술 | 비고 |
-|------|------|------|
-| 프론트엔드 | HTML5 / CSS3 / Vanilla JS (ES6+) | 별도 프레임워크 없음 |
-| 백엔드 | Python 3.11+ / FastAPI / Uvicorn | CORS, Static Page(`index.html`) 라우팅, `/docs` 제공 |
-| AI 연동 | `langchain`, `langchain-upstage` | 모델: `solar-pro4` |
-| 환경 변수 | `python-dotenv` | `.env` 내 `UPSTAGE_API_KEY` 관리 |
-| 배포 | GitHub / Vercel | 프론트엔드 및 백엔드 배포 |
+| 영역       | 기술                             | 비고                                                 |
+| ---------- | -------------------------------- | ---------------------------------------------------- |
+| 프론트엔드 | HTML5 / CSS3 / Vanilla JS (ES6+) | 별도 프레임워크 없음                                 |
+| 백엔드     | Python 3.11+ / FastAPI / Uvicorn | CORS, Static Page(`index.html`) 라우팅, `/docs` 제공 |
+| AI 연동    | `langchain`, `langchain-upstage` | 모델: `solar-pro4`                                   |
+| 환경 변수  | `python-dotenv`                  | `.env` 내 `UPSTAGE_API_KEY` 관리                     |
+| 배포       | GitHub / Vercel                  | 프론트엔드 및 백엔드 배포                            |
 
 ---
 
@@ -135,3 +135,16 @@ uvicorn main:app --reload --port 8000
 
 - **Swagger UI**: `http://localhost:8000/docs`
 - **Health Check**: `http://localhost:8000/health`
+
+---
+
+## 6. @PRD_업무말투변환기.md 문서와 AGENTS.md 문서 항상 최신화 하기
+- 모든 변경사항이 발생하면 (예를 들어 기능이나 요구사항이 변경 되거나, 화면명세가 변경되거나, Source Code가 변경 되거나 라이브러리 버전이 변경되면) 관련된 markdown 문서들도 반드시 업데이트 합니다. 
+- 구현이 완료된 사항들은 `@PRD_업무말투변환기.md\2. 완료 체크리스트`에 모두 체크표시를 해서 완료 되었음을 반드시 표시하세요.
+- `@PRD_업무말투변환기.md\8. 단계별 구현 순서` 에서도 단계별로 구현이 완료되면 체크표시를 해서 완료 되었음을 반드시 표시하세요.
+
+---
+
+## 7. Plan 수립한 결과를 @plans/ 폴더에 md 형식으로 저장하세요.
+- 단계별 구현을 요청하면 먼저 단계별 plan markdown 문서를 @plans/ 폴더 아래에 작성하세요.
+- plan을 먼저 작성하고 반드시 확인을 받으세요. 

@@ -1,3 +1,6 @@
 mcp_config.json
 .env
 .env.*
+__pycache__/
+*.pyc
+.venv/
